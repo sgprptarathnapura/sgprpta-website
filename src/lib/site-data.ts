@@ -57,7 +57,7 @@ export const BOARD = [
   { name: "Mr. H.W. Roopasinghe", phone: "+94 71 443 0797" },
   { name: "Mr. H.A.N.T.K. Jayasena ", phone: "+94 71 513 1303" },
   { name: "Mr. D.M.W.B. Delpitiya ", phone: "+94 76 330 6777" },
-  
+
 ];
 
 export const INFO_OFFICER = {
@@ -145,7 +145,7 @@ const avatar = (name: string) =>
 
 // Position keys map to translation entries under `positions.*`.
 export const STAFF = [
-  { name: "H. N. T. K. Jayasena", positionKey: "gm_acting", photo: avatar("H N T K Jayasena") },
+  { name: "H. A. N. T. K. Jayasena", positionKey: "gm_acting", photo: avatar("H N T K Jayasena") },
   { name: "D. L. T. M. Disanayaka", positionKey: "operational_manager", photo: avatar("D L T M Disanayaka") },
   { name: "M. L. Thamali Dhanushika", positionKey: "assistant_manager", photo: avatar("T L Dhanushika") },
   { name: "K. M. Udeshika Madubhashini", positionKey: "chief_mso", photo: avatar("Udeshika Madubhashini") },
